@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Med Spa Marketing Agency | Fill Your Calendar with High-Value Clients</title>
+    <meta name="description" content="Specialized marketing agency for medical spas and aesthetic clinics. Get more Botox, filler, and laser clients with our proven SEO and content amplification system. $2,497/month.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #8B5CF6;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #8B5CF6;
+        }
+        
+        .cta-button {
+            background: #8B5CF6;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background: #7C3AED;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 6rem 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+        
+        .hero .subtext {
+            font-size: 1.125rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .primary-cta {
+            background: white;
+            color: #764ba2;
+            padding: 1rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.125rem;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        
+        .primary-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        .secondary-cta {
+            background: transparent;
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.125rem;
+            border: 2px solid white;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        
+        .secondary-cta:hover {
+            background: white;
+            color: #764ba2;
+        }
+        
+        /* Problem Section */
+        .problem-section {
+            background: #FEF3C7;
+            padding: 5rem 0;
+        }
+        
+        .problem-section h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #92400E;
+        }
+        
+        .problems {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .problem-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .problem-card h3 {
+            color: #DC2626;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        /* Solution Section */
+        .solution-section {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .solution-section h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #1F2937;
+        }
+        
+        .solution-intro {
+            text-align: center;
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+            color: #6B7280;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .feature-card {
+            padding: 2rem;
+            border: 2px solid #E5E7EB;
+            border-radius: 12px;
+            transition: all 0.3s;
+        }
+        
+        .feature-card:hover {
+            border-color: #8B5CF6;
+            box-shadow: 0 10px 25px rgba(139, 92, 246, 0.15);
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card h3 {
+            color: #1F2937;
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .feature-card .value {
+            color: #10B981;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: 0.875rem;
+        }
+        
+        /* Pricing Section */
+        .pricing-section {
+            background: #F9FAFB;
+            padding: 5rem 0;
+        }
+        
+        .pricing-section h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .pricing-card {
+            background: white;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            border: 3px solid #8B5CF6;
+        }
+        
+        .price-tag {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .price {
+            font-size: 4rem;
+            font-weight: 800;
+            color: #8B5CF6;
+        }
+        
+        .price-period {
+            font-size: 1.25rem;
+            color: #6B7280;
+        }
+        
+        .value-statement {
+            text-align: center;
+            font-size: 1.125rem;
+            color: #10B981;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        
+        .features-list {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .features-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #E5E7EB;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .features-list li:before {
+            content: "✓";
+            color: #10B981;
+            font-weight: bold;
+            margin-right: 1rem;
+            font-size: 1.25rem;
+        }
+        
+        .guarantee {
+            background: #FEF3C7;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 2rem;
+            font-weight: 600;
+            color: #92400E;
+        }
+        
+        /* Case Study Section */
+        .case-study-section {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .case-study-section h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .case-study {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 16px;
+        }
+        
+        .case-study h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .case-study-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            background: #F9FAFB;
+            padding: 5rem 0;
+        }
+        
+        .faq-section h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .faq-item {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .faq-item h3 {
+            color: #8B5CF6;
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+        
+        /* Footer CTA */
+        .footer-cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+        
+        .footer-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-cta p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1F2937;
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.125rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">🏥 MedSpa Growth</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="#contact" class="cta-button">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Fill Your Med Spa Calendar<br>With High-Value Clients</h1>
+            <p class="subtitle">The Only Marketing System Built Exclusively for Medical Spas & Aesthetic Clinics</p>
+            <p class="subtext">Get 20-30 New Botox, Filler & Laser Clients Every Month (Or You Don't Pay)</p>
+            <div class="hero-cta">
+                <a href="#contact" class="primary-cta">Book Your Free Strategy Call →</a>
+                <a href="#results" class="secondary-cta">See Our Client Results</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <h2>Is Your Med Spa Struggling With These Problems?</h2>
+            <div class="problems">
+                <div class="problem-card">
+                    <h3>❌ Empty Appointment Slots</h3>
+                    <p>You're spending thousands on ads but your calendar still has gaps. You need consistent, high-quality leads every single week.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>❌ Lost to Competitors</h3>
+                    <p>When people search "Botox near me" or "lip filler [your city]", your competitors show up first. You're invisible online.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>❌ Wasting Money on Marketing</h3>
+                    <p>You've tried Facebook ads, Instagram influencers, SEO agencies... nothing delivers consistent ROI. You're tired of empty promises.</p>
+                </div>
+            </div>
+            <div style="text-align: center; padding: 2rem; background: white; border-radius: 12px;">
+                <h3 style="color: #10B981; font-size: 1.75rem; margin-bottom: 1rem;">There's a Better Way...</h3>
+                <p style="font-size: 1.125rem;">Our Med Spa Growth System uses the exact same strategies that billion-dollar aesthetic brands use to dominate their markets.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section" id="services">
+        <div class="container">
+            <h2>The Med Spa Growth System</h2>
+            <p class="solution-intro">A proven, done-for-you marketing system that fills your calendar with qualified clients who are ready to book $1,000+ treatments.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">📰</div>
+                    <h3>Press Release Distribution</h3>
+                    <div class="value">$399/month value</div>
+                    <p>Get featured on 300+ major news sites including Google News, Yahoo, and industry publications. Build instant credibility and authority in your market.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>2 press releases per month</li>
+                        <li>Featured on Google News</li>
+                        <li>Distributed to local media</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3>Local SEO Domination</h3>
+                    <div class="value">$997/month value</div>
+                    <p>Rank #1 when people search "Botox near me", "lip filler [your city]", or "laser hair removal". We get you in front of people ready to book NOW.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>Google Business optimization</li>
+                        <li>50+ directory citations</li>
+                        <li>Review generation system</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Content Amplification</h3>
+                    <div class="value">$697/month value</div>
+                    <p>We create and distribute high-quality content that educates potential clients and positions you as THE expert in your area.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>4 SEO blog posts monthly</li>
+                        <li>Social media distribution</li>
+                        <li>Video content repurposing</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Performance Dashboard</h3>
+                    <div class="value">$200/month value</div>
+                    <p>See exactly where every dollar goes with our real-time dashboard tracking rankings, traffic, leads, and patient acquisition cost.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>Monthly performance reports</li>
+                        <li>ROI tracking</li>
+                        <li>Lead attribution</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2>Simple, Performance-Based Pricing</h2>
+            <div class="pricing-card">
+                <div class="price-tag">
+                    <div class="price">$2,497</div>
+                    <div class="price-period">/month</div>
+                </div>
+                <div class="value-statement">Total Value: $2,293/month | You Save When You Bundle</div>
+                
+                <h3 style="text-align: center; margin-bottom: 1.5rem;">Everything Included:</h3>
+                <ul class="features-list">
+                    <li><strong>2 Press Releases/Month</strong> - Featured on Google News + 300 sites</li>
+                    <li><strong>Complete Local SEO Setup</strong> - Google Business + 50 citations</li>
+                    <li><strong>4 SEO Blog Posts</strong> - Written by aesthetic industry experts</li>
+                    <li><strong>Review Generation System</strong> - Get 5-10 new 5-star reviews monthly</li>
+                    <li><strong>Social Media Distribution</strong> - Amplify content across all platforms</li>
+                    <li><strong>Monthly Strategy Calls</strong> - Direct access to your account manager</li>
+                    <li><strong>Performance Dashboard</strong> - Track every lead and conversion</li>
+                    <li><strong>Competitive Analysis</strong> - Know what your competitors are doing</li>
+                </ul>
+                
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="#contact" class="cta-button" style="padding: 1.25rem 3rem; font-size: 1.25rem;">Start Your Free Trial →</a>
+                </div>
+                
+                <div class="guarantee">
+                    <strong>🛡️ 90-Day Performance Guarantee</strong><br>
+                    If we don't get you at least 15 qualified leads in 90 days, we'll work for FREE until we do.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Section -->
+    <section class="case-study-section" id="results">
+        <div class="container">
+            <h2>Real Results from Real Med Spas</h2>
+            <div class="case-study">
+                <h3>Radiant Aesthetics - Scottsdale, AZ</h3>
+                <p style="font-size: 1.125rem; margin-bottom: 2rem;">Dr. Sarah Chen was spending $8,000/month on Facebook ads with inconsistent results. After switching to our system...</p>
+                
+                <div class="case-study-stats">
+                    <div class="stat">
+                        <div class="stat-number">247%</div>
+                        <div class="stat-label">Increase in<br>New Clients</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">$127K</div>
+                        <div class="stat-label">Additional Monthly<br>Revenue</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">#1</div>
+                        <div class="stat-label">Ranking for<br>12 Keywords</div>
+                    </div>
+                </div>
+                
+                <p style="margin-top: 2rem; font-style: italic; font-size: 1.125rem; border-left: 4px solid white; padding-left: 1.5rem;">
+                    "Within 4 months, we were completely booked out 3 weeks in advance. We actually had to hire another injector because we had so many clients. Best investment we've ever made."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <h3>How quickly will I see results?</h3>
+                <p>Most clients see an increase in phone calls and online bookings within 30-45 days. Full SEO results (ranking #1-3 for your target keywords) typically take 90-120 days. However, the press releases generate immediate visibility and credibility.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Do you work with med spas in competitive markets?</h3>
+                <p>Yes! In fact, competitive markets are where our system shines brightest. We specialize in helping med spas dominate in cities like Los Angeles, Miami, New York, Dallas, and Scottsdale where competition is fierce.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>What if I'm already doing some marketing?</h3>
+                <p>Perfect! Our system is designed to complement and amplify what's already working while fixing what isn't. We'll audit your current efforts and show you exactly where you're losing money and opportunities.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>How is this different from hiring an SEO agency?</h3>
+                <p>Traditional SEO agencies charge $3,000-$10,000/month and take 6-12 months to show results. Our system costs less, works faster, and includes press releases and content amplification that SEO agencies don't offer. Plus, we guarantee results or you don't pay.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>What types of treatments do your clients offer?</h3>
+                <p>Our clients offer everything from Botox, fillers, and laser treatments to body contouring, skincare, and wellness services. If you're a medical spa, aesthetic clinic, or cosmetic practice, this system works for you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta" id="contact">
+        <div class="container">
+            <h2>Ready to Fill Your Calendar?</h2>
+            <p>Book a free 30-minute strategy call and we'll show you exactly how to get 20-30 new high-value clients every month.</p>
+            <a href="mailto:hello@medspagrowth.com?subject=Strategy Call Request" class="primary-cta" style="background: white; color: #764ba2; padding: 1.25rem 3rem; font-size: 1.25rem;">Book Your Free Strategy Call →</a>
+            <p style="margin-top: 1.5rem; font-size: 0.875rem; opacity: 0.8;">No pressure, no sales pitch. Just a genuine conversation about growing your med spa.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MedSpa Growth Agency. All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.875rem;">Specialized Marketing for Medical Spas & Aesthetic Clinics</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
